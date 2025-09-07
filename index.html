@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Drive2Own NYC — Lease-to-Own</title>
+  <meta name="description" content="Own your TLC-ready vehicle. Sienna WAV $750/week · 42 months. Transit Connect $600/week · 42 months. Apply online and build equity — plates in your name at term end, subject to TLC availability."/>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <div class="brand"><img src="assets/logo.svg" width="34" height="34" alt="logo"/><span id="brandTitle">Drive2Own NYC</span></div>
+      <nav class="nav-links">
+        <a href="#how">How It Works</a>
+        <a href="#apply" class="btn">Apply</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1 id="headline">Own Your Toyota Sienna WAV — $750/week · 42 months</h1>
+          <p id="tagline">Stop paying rent. Build equity in your TLC vehicle. We make it hassle‑free.</p>
+          <div class="badges">
+            <span class="badge">TLC / FHV Ready</span>
+            <span class="badge">Wheelchair Accessible (WAV)</span>
+            <span class="badge">Plates in Your Name*</span>
+            <span class="badge">Simple Requirements</span>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="#apply" class="btn">Apply Now</a>
+            <a href="#how" class="btn ghost">How It Works</a>
+          </div>
+          <div class="hero-card" style="margin-top:18px;">
+            <div class="kpis">
+              <div><div class="kpi" id="kpiWeekly">$750 <small>/wk</small></div><div class="subtle">Flat weekly payment</div></div>
+              <div><div class="kpi">42 <small>months</small></div><div class="subtle">Fixed term</div></div>
+              <div><div class="kpi">0 hidden</div><div class="subtle">No junk fees</div></div>
+            </div>
+            <div class="urgent">Limited spots available this month — secure yours today.</div>
+            <div class="subtle" style="font-size:12px; margin-top:8px;">*We assist with getting plates in your name after the full term of the lease‑to‑own, provided TLC availability and compliance remain open.</div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img id="heroImg" src="https://placehold.co/960x540/png?text=Toyota+Sienna+WAV" alt="Toyota Sienna WAV" style="width:100%; border-radius:12px; display:block;"/>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <h2>How It Works</h2>
+        <p class="subtle">Simple, fair, and built for NYC drivers.</p>
+        <div class="cards" style="margin-top:18px;">
+          <div class="card"><h3>1) Apply Online</h3><p>Short form. All you need is your TLC license and driver’s license.</p></div>
+          <div class="card"><h3>2) Get Your Vehicle</h3><p>Fast approval. Choose from Sienna WAV or Transit Connect.</p></div>
+          <div class="card"><h3>3) Build Equity</h3><p>Make weekly payments. At term end, the vehicle and plates can be in your name.*</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="vehicle">
+      <div class="container">
+        <h2>Our Vehicles</h2>
+        <div id="vehicleGrid" class="vehicles" style="margin-top:18px;"></div>
+      </div>
+    </section>
+
+    <section class="section" id="plates">
+      <div class="container">
+        <h2>Own Your TLC Plates, Build Your Future</h2>
+        <p class="subtle">We make the process simple—so the plates are in <strong>your</strong> name and the equity is yours.</p>
+        <div class="cards" style="margin-top:18px;">
+          <div class="card"><h3>Guided A–Z Support</h3><p>From paperwork to scheduling and checklists, our team walks you through each step.</p></div>
+          <div class="card"><h3>You Own It</h3><p>Stop paying rent. Our lease‑to‑own path helps you build long‑term value.</p></div>
+          <div class="card"><h3>Clear & Compliant</h3><p><em>Important:</em> TLC and insurers decide approvals and status. We assist the process, but eligibility and ongoing compliance remain with the driver.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apply">
+      <div class="container">
+        <h2>Apply Now — Takes ~5 minutes</h2>
+        <p class="subtle">Limited availability this month.</p>
+        <form id="applicationForm" class="form" novalidate>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <label>Full Name<input type="text" name="fullName" required placeholder="First Last"></label>
+            <label>Email<input type="email" name="email" required placeholder="you@example.com"></label>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <label>Mobile Phone<input type="tel" name="phone" required placeholder="+1 555 555 5555"></label>
+            <label>TLC License #<input type="text" name="tlcNumber" required placeholder="e.g., 1234567"></label>
+          </div>
+          <label>Preferred Term<input type="text" value="42 months" disabled></label>
+          <label>Notes (optional)<textarea name="notes" rows="4" placeholder="Anything we should know (borough, WAV details, mileage)…"></textarea></label>
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="submit" class="btn">Submit Application</button>
+            <a id="mailtoFallback" class="btn ghost" href="#">Email Instead</a>
+          </div>
+          <div id="formMsg" class="subtle" style="margin-top:8px;"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> <span id="legalName">Drive2Own NYC LLC</span> · <span id="contact"></span></div>
+  </footer>
+</body>
+</html>
